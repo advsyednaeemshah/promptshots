@@ -1,0 +1,5 @@
+{
+  "name": "PromptShot by SNS",
+  "description": "An advanced AI tool for YouTubers to convert a YouTube script from any format into a downloadable batch of AI image prompts. It processes uploaded files, splits content logically, and provides a direct download link for the results.",
+  "requestFramePermissions": []
+}
